@@ -6,7 +6,7 @@ permalink: /publi
 # Publications & Conferences
 
 ## 2026
-- M. Chauveau, Y. Kleeorin, E. Hinds, I. Junier, R. Ranganathan, O. Rivoire. Improved inference of multiscale sequence statistics in generative protein models. In PLOS Computational Biology. [[bioRxiv](https://www.biorxiv.org/content/10.64898/2026.04.06.716859v1)]
+- M. Chauveau, Y. Kleeorin, E. Hinds, I. Junier, R. Ranganathan, O. Rivoire. Improved inference of multiscale sequence statistics in generative protein models. In [PLOS Computational Biology](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014966#sec024). [[bioRxiv](https://www.biorxiv.org/content/10.64898/2026.04.06.716859v1)]
 - P. Guénon, M. Chauveau, K. Filipowskac, I. Tunon, C. Nizak, K. Reynolds, G. Stirnemann, O. Rivoire, D. Laage. Mechanism of catalytic regulation by an allosteric hot spot in dihydrofolate reductase. In [Proceedings of the National Academy of Sciences](https://www.pnas.org/doi/10.1073/pnas.2610950123). [[chemRxiv](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15001827/v1)]
 - M. Jullien, M. Chauveau, S. Chobert, E. Bouvet, W. Schmitt, F. Pierrel, S. Abby, N. Varoquaux, I. Junier. COCOA-Tree: Phylogenetic visualization and comparative analysis of coevolving residues. In [Peer Community Journal](https://mcb.peercommunityin.org/articles/rec?id=684). [[bioRxiv](https://doi.org/10.64898/2026.02.05.703816)]
 
